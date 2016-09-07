@@ -1,4 +1,3 @@
-# Futures and promises
 
 1. [Rust](#rust)
 2. [C++](#c)
