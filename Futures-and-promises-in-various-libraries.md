@@ -27,6 +27,7 @@
 * Give control to the programmer to execute the future on a specific thread or thread pool. Most Future implementations only provide the means to execute the Future on "a" thread and the programmer cannot specify the thread. For performance optimization it is a nice to have feature to be able to execute futures on a chosen thread.
 * Futures can return a value or an "exception", which allows for better error/exception handling.
 * Alternatively, [folly fibers](https://github.com/facebook/folly/tree/master/folly/fibers) can be used (equivalent to uThread) to avoid heap allocation and have a simpler code interface.
+* [Continuations vs Futures](https://github.com/facebook/folly/tree/master/folly/futures#what-about-proper-contin)
 
 ### [C++11 std::future](http://en.cppreference.com/w/cpp/thread/future) 
 * Doesn't yet support chain Callbacks
