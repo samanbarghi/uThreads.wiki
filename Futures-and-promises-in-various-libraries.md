@@ -85,3 +85,4 @@ There are 3 ways of implementing Future/Promise:
 * We can use joinable uThreads to implement all the above features
 * Using some sort of event-loop can help avoid performance overheads
    * it requires integrating uThreads with event based systems
+* It is also possible to provide a wrapper around callback, and pass executors (uThreads) to Futures if needed. 
